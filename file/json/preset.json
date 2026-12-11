@@ -139,7 +139,7 @@
       }
     ]
   }
-],"version":"78","upurl":"https://file.gldhn.top/file/uppack/1.0.5.0-78.zip","uphash":"4217d1fccf077c339d226e0a28640a1f","opurl":"https://file.gldhn.top/file/openp2p-3.25.11.windows-386.zip","ophash":"289065d80eb484e784dde58743fa86a8","uplog":"# OpenP2P Launcher v1.0.8 更新日志\n\n## 实验功能与节点升级\n- 新增 **FastP2P 实验节点（测试）**（仅 64 位 Windows 可见）：在「设置 → 连接节点」切换后自动后台下载 FastP2P 核心，启动时自动将现有隧道配置转化为 FastP2P 格式（不影响原 OpenP2P 配置），用于复杂 NAT 环境的连接成功率对比测试（联机双方均须选择该节点）。\n- 备用节点（`p.gldhn.top`）服务端已全面升级并切换为与主节点一致的当前 OpenP2P 核心，不再需要单独下载旧版核心。\n- 新增轻量匿名连接成功率与在线统计（按节点区分，启动运行超过 10 秒记一次有效尝试），用于持续观测与优化各节点及实验核心的穿透表现。\n\n## 稳定性与体验优化\n- **修复更新下载偶发「将内容复制到流时出错」**：重构更新下载为流式写入临时文件 + 主源/Gitee 镜像双源自动回退重试 + 落地前 MD5 完整性校验 + 强制 TLS 1.2。\n- **节点异常切换提示**：当连接节点失败或超过 15 秒未连上时，在界面横幅与日志中主动提醒前往「设置 → 连接节点」切换备用节点临时使用。\n- **平滑滚动**：隧道列表与 EasyTier 列表启用像素级平滑滚动，消除滚轮卡顿跳行感。\n","servers":[
+],"version":"78","upurl":"https://file.gldhn.top/file/uppack/1.0.5.0-78.zip","uphash":"4217d1fccf077c339d226e0a28640a1f","opurl":"https://file.gldhn.top/file/openp2p-3.25.11.windows-386.zip","ophash":"289065d80eb484e784dde58743fa86a8","uplog":"# OpenP2P Launcher v1.0.9 更新日志\n\n## FastP2P 实验节点诊断与统计优化\n- 新增 **FastP2P 连接失败日志上报**（仅在 FastP2P 实验节点连接失败时触发）：首次上报前会弹窗征求用户同意，明确说明上报内容、用途（协助定位与优化 NAT 穿透成功率）及数据使用完毕后立即删除不保留；用户可一键同意或拒绝，拒绝后不再询问与上报。\n- **排除「对方不在线」干扰**：连接成功率统计与 FastP2P 失败日志上报均自动排除对端未开启程序（`peer offline`）的情况，避免误计为穿透失败或弹出无关提示。\n","servers":[
   {
     "ServerHost": "api.openp2p.cn",
     "ServerName": "主节点",
